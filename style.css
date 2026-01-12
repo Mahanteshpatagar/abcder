@@ -1,0 +1,23 @@
+.main{
+    display: flex;
+    margin-top: 200px;
+    margin-left: 600px;
+    text-align: center;
+}
+.sing{
+    display: flex;
+}
+
+.rightlogin{
+    background-color: rgb(193, 95, 95);
+    width: 500px;
+    height: 400px;
+    align-items: center;
+
+
+}
+
+.leftlogin{
+    background-color: rgb(226, 212, 212);
+    width: 500px;
+}
